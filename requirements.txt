@@ -1,0 +1,3 @@
+# VB 转 Python 转换器 - 依赖
+# 仅打包时需要 PyInstaller
+pyinstaller>=6.0.0
